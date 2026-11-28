@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/cfill", "destination": "https://c-fill.vercel.app/cfill" },
+    { "source": "/cfill/:path*", "destination": "https://c-fill.vercel.app/cfill/:path*" },
+    { "source": "/fars", "destination": "https://farsystem.vercel.app/fars" },
+    { "source": "/fars/:path*", "destination": "https://farsystem.vercel.app/fars/:path*" },
+    { "source": "/((?!cfill|fars).*)", "destination": "/index.html" }
+  ]
+}
